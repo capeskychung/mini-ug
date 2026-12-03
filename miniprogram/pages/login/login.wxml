@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="title">连接你的 NAS</view>
+  <view class="subtitle">使用 NAS 本地账号登录绿联 UGOS Pro。设备地址由你的网关配置。</view>
+  <view class="card">
+    <label>NAS 账号</label><input value="{{username}}" bindinput="onUsername" placeholder="请输入本地账号" maxlength="128" />
+    <label>密码</label><input password value="{{password}}" bindinput="onPassword" placeholder="请输入密码" maxlength="256" />
+    <label>动态验证码（如已开启两步验证）</label><input value="{{otp}}" bindinput="onOtp" type="number" maxlength="8" placeholder="未开启可留空" />
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+    <button bindtap="login" loading="{{loading}}" disabled="{{loading}}">登录</button>
+  </view>
+  <view class="subtitle">密码与登录会话不保存到本地。请只连接你信任的网关。</view>
+</view>
