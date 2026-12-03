@@ -1,0 +1,10 @@
+<view class="container">
+  <view class="title">我的 NAS</view>
+  <view class="card">
+    <view class="detail">账号：{{username}}</view>
+    <view class="detail">{{status}}</view>
+    <view wx:if="{{error}}" class="error">{{error}}</view>
+    <button bindtap="verify" loading="{{loading}}" disabled="{{loading}}">验证连接</button>
+    <button bindtap="logout" disabled="{{loading}}">退出登录</button>
+  </view>
+</view>
